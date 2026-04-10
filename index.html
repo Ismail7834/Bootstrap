@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Şah Market</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="İmages/Logo.png" alt="Logo" width="40" class="me-2">
+                <span class="fw-bold">Şah Market</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#sahNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="sahNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fw-bold text-white">
+                    <li class="nav-item"><a class="nav-link" href="#firsatlar">Kampanyalar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#temizlik">Temizlik</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#meyve-sebze">Manav</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#et-sut">Et & Süt</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#atistirmalik">Atıştırmalık</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#bakliyat">Bakliyat</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#iletisim">İletişim</a></li>
+                </ul>
+                <div class="d-flex ms-lg-3 align-items-center gap-3">
+                    <a href="#" class="text-white fs-5"><i class="fa-regular fa-user"></i></a>
+                    <a href="#" class="text-white position-relative fs-5">
+                        <i class="fa-solid fa-basket-shopping"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-circle bg-danger" style="font-size: 0.5rem;">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header id="firsatlar">
+    <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="4" aria-label="Slide 5"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="2000">
+                <img src="İmages/slider-image.jpg" class="d-block w-100" style="max-height: 700px; object-fit: cover; background-color: #000;">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                    <h5 class="fw-bold">Taze Meyve ve Sebzeler</h5>
+                    <p>Her sabah dalından sofranıza en taze ürünler Şah Market'te.</p>
+                </div>
+            </div>
+
+            <div class="carousel-item" data-bs-interval="2000">
+                <img src="İmages/slider-image2.jpg" class="d-block w-100" style="max-height: 700px; object-fit: fill; background-color: #000;">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                    <h5 class="fw-bold">Temizlikte Dev İndirim</h5>
+                    <p>Tüm hijyen ürünlerinde seçili markalarda %30 indirim.</p>
+                </div>
+            </div>
+
+            <div class="carousel-item" data-bs-interval="2000">
+                <img src="İmages/slider-image3.jpg" class="d-block w-100" style="max-height: 700px; object-fit: cover; background-color: #000;">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                    <h5 class="fw-bold">Et ve Süt Ürünlerinde İnanılmaz Fiyatlar</h5>
+                    <p>Tüm Et ve Süt ürünlerinde %10 bedava.</p>
+                </div>
+            </div>
+
+            <div class="carousel-item" data-bs-interval="2000">
+                <img src="İmages/slider-image4.jpg" class="d-block w-100" style="max-height: 700px; width: 100%; object-fit: fill; background-color: #000;">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                    <h5 class="fw-bold">Sizce de Eğlence Vakti Gelmedi mi?</h5>
+                    <p>Büyük boy atıştırmalıklarda Büyük boy indirimler.</p>
+                </div>
+            </div>
+
+            <div class="carousel-item" data-bs-interval="2000">
+                <img src="İmages/slider-image5 (2).jpg" class="d-block w-100" style="max-height: 700px; object-fit: cover; background-color: #000;">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                    <h5 class="fw-bold">Ramazan Yaklaştı Stok Vakti</h5>
+                    <p>Seçili bakliyat ürünlerinde 1kg alana yarım kilo bedava.</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Geri</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">İleri</span>
+        </button>
+    </div>
+</header>
+
+    <main class="container my-5">
+
+        <section id="temizlik" class="mb-5">
+            <div class="d-flex align-items-center mb-4">
+                <h3 class="fw-bold text-success border-start border-success border-5 ps-3 mb-0">Temizlik Malzemeleri</h3>
+            </div>
+            <div class="row row-cols-2 row-cols-md-3 g-4">
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="İmages/yuzey-temizleyici.jpg" class="card-img-top p-3" style="height: 200px; object-fit: contain;" alt="Ürün">
+                        <div class="card-body text-center pt-0">
+                            <h6 class="card-title fw-bold small">Yüzey Temizleyici 1L</h6>
+                            <p class="text-danger fw-bold mb-2">69.90 TL</p>
+                            <button class="btn btn-outline-success btn-sm w-100 rounded-pill">Sepete Ekle</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="İmages/Domestos.jpg" class="card-img-top p-3" style="height: 200px; object-fit: contain;" alt="Ürün">
+                        <div class="card-body text-center pt-0">
+                            <h6 class="card-title fw-bold small">Çamaşır Suyu 750ml</h6>
+                            <p class="text-danger fw-bold mb-2">56.50 TL</p>
+                            <button class="btn btn-outline-success btn-sm w-100 rounded-pill">Sepete Ekle</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="İmages/CifKrem.jpg" class="card-img-top p-3" style="height: 200px; object-fit: contain;" alt="Ürün">
+                        <div class="card-body text-center pt-0">
+                            <h6 class="card-title fw-bold small">Bulaşık Deterjanı</h6>
+                            <p class="text-danger fw-bold mb-2">80.00 TL</p>
+                            <button class="btn btn-outline-success btn-sm w-100 rounded-pill">Sepete Ekle</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="meyve-sebze" class="mb-5">
+            <div class="d-flex align-items-center mb-4">
+                <h3 class="fw-bold text-success border-start border-warning border-5 ps-3 mb-0">Taze Meyve & Sebze</h3>
+            </div>
+            <div class="row row-cols-2 row-cols-md-3 g-4">
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="İmages/elma.jpg" class="card-img-top p-3" style="height: 200px; object-fit: contain;" alt="Ürün">
+                        <div class="card-body text-center pt-0">
+                            <h6 class="card-title fw-bold small">Organik Elma (Kg)</h6>
+                            <p class="text-danger fw-bold mb-2">50.00 TL</p>
+                            <button class="btn btn-outline-success btn-sm w-100 rounded-pill">Sepete Ekle</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="İmages/domates.jpg" class="card-img-top p-3" style="height: 200px; object-fit: contain;" alt="Ürün">
+                        <div class="card-body text-center pt-0">
+                            <h6 class="card-title fw-bold small">Salkım Domates (Kg)</h6>
+                            <p class="text-danger fw-bold mb-2">100.00 TL</p>
+                            <button class="btn btn-outline-success btn-sm w-100 rounded-pill">Sepete Ekle</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="İmages/muz.png" class="card-img-top p-3" style="height: 200px; object-fit: contain;" alt="Ürün">
+                        <div class="card-body text-center pt-0">
+                            <h6 class="card-title fw-bold small">İthal Muz (Kg)</h6>
+                            <p class="text-danger fw-bold mb-2">70.00 TL</p>
+                            <button class="btn btn-outline-success btn-sm w-100 rounded-pill">Sepete Ekle</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="et-sut" class="mb-5">
+            <div class="d-flex align-items-center mb-4">
+                <h3 class="fw-bold text-success border-start border-danger border-5 ps-3 mb-0">Et ve Süt Ürünleri</h3>
+            </div>
+            <div class="row row-cols-2 row-cols-md-3 g-4">
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="İmages/kiyma.jpg" class="card-img-top p-3" style="height: 200px; object-fit: contain;" alt="Ürün">
+                        <div class="card-body text-center pt-0">
+                            <h6 class="card-title fw-bold small">Dana Kıyma (500g)</h6>
+                            <p class="text-danger fw-bold mb-2">180.00 TL</p>
+                            <button class="btn btn-outline-success btn-sm w-100 rounded-pill">Sepete Ekle</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="İmages/sut.jpg" class="card-img-top p-3" style="height: 200px; object-fit: contain;" alt="Ürün">
+                        <div class="card-body text-center pt-0">
+                            <h6 class="card-title fw-bold small">Tam Yağlı Süt 1L</h6>
+                            <p class="text-danger fw-bold mb-2">52.50 TL</p>
+                            <button class="btn btn-outline-success btn-sm w-100 rounded-pill">Sepete Ekle</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="İmages/peynir.jpg" class="card-img-top p-3" style="height: 200px; object-fit: contain;" alt="Ürün">
+                        <div class="card-body text-center pt-0">
+                            <h6 class="card-title fw-bold small">Beyaz Peynir 500g</h6>
+                            <p class="text-danger fw-bold mb-2">95.00 TL</p>
+                            <button class="btn btn-outline-success btn-sm w-100 rounded-pill">Sepete Ekle</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="atistirmalik" class="mb-5">
+            <div class="d-flex align-items-center mb-4">
+                <h3 class="fw-bold text-success border-start border-primary border-5 ps-3 mb-0">Atıştırmalık</h3>
+            </div>
+            <div class="row row-cols-2 row-cols-md-3 g-4">
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="İmages/kuruyemis.jpg" class="card-img-top p-3" style="height: 200px; object-fit: contain;" alt="Ürün">
+                        <div class="card-body text-center pt-0">
+                            <h6 class="card-title fw-bold small">Karışık Kuruyemiş</h6>
+                            <p class="text-danger fw-bold mb-2">85.00 TL</p>
+                            <button class="btn btn-outline-success btn-sm w-100 rounded-pill">Sepete Ekle</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="İmages/cikolata.jpg" class="card-img-top p-3" style="height: 200px; object-fit: contain;" alt="Ürün">
+                        <div class="card-body text-center pt-0">
+                            <h6 class="card-title fw-bold small">Sütlü Çikolata 80g</h6>
+                            <p class="text-danger fw-bold mb-2">70.00 TL</p>
+                            <button class="btn btn-outline-success btn-sm w-100 rounded-pill">Sepete Ekle</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="İmages/biskuvi.jpg" class="card-img-top p-3" style="height: 200px; object-fit: contain;" alt="Ürün">
+                        <div class="card-body text-center pt-0">
+                            <h6 class="card-title fw-bold small">Sütlü Çikolatalı Bisküvi</h6>
+                            <p class="text-danger fw-bold mb-2">40.00 TL</p>
+                            <button class="btn btn-outline-success btn-sm w-100 rounded-pill">Sepete Ekle</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="bakliyat" class="mb-5 ">
+            <div class="d-flex align-items-center mb-4">
+                <h3 class="fw-bold text-success border-start border-info border-5 ps-3 mb-0">Bakliyatlar</h3>
+            </div>
+            <div class="row row-cols-2 row-cols-md-3 ">
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="İmages/pirinc.jpg" class="card-img-top p-3" style="height: 200px; object-fit: contain;" alt="Ürün">
+                        <div class="card-body text-center pt-0">
+                            <h6 class="card-title fw-bold small">Pilavlık Pirinç 1kg</h6>
+                            <p class="text-danger fw-bold mb-2">48.00 TL</p>
+                            <button class="btn btn-outline-success btn-sm w-100 rounded-pill">Sepete Ekle</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="İmages/mercimek.jpg" class="card-img-top p-3" style="height: 200px; object-fit: contain;" alt="Ürün">
+                        <div class="card-body text-center pt-0">
+                            <h6 class="card-title fw-bold small">Kırmızı Mercimek 1kg</h6>
+                            <p class="text-danger fw-bold mb-2">36.00 TL</p>
+                            <button class="btn btn-outline-success btn-sm w-100 rounded-pill">Sepete Ekle</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="İmages/makarnna.jpg" class="card-img-top p-3" style="height: 200px; object-fit: contain;" alt="Ürün">
+                        <div class="card-body text-center pt-0">
+                            <h6 class="card-title fw-bold small">Burgu Makarna 500g</h6>
+                            <p class="text-danger fw-bold mb-2">30.00 TL</p>
+                            <button class="btn btn-outline-success btn-sm w-100 rounded-pill">Sepete Ekle</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <section id="iletisim" class="bg-white py-5 border-top shadow-sm">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-4">İletişim</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-4 border-end">
+                    <i class="fa-solid fa-phone text-success fs-3 mb-2"></i>
+                    <p class="mb-0 fw-medium">+90 500 123 45 67</p>
+                </div>
+                <div class="col-md-4">
+                    <i class="fa-solid fa-envelope text-success fs-3 mb-2"></i>
+                    <p class="mb-0 fw-medium">info@sahmarket.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black py-4 border-top">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+            <span class="text-white fw-bold small">&copy; 2026 Şah Market.</span>
+            <span class="text-white small">Tazeliğin Adresi</span>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
